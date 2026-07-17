@@ -1,0 +1,6 @@
+{
+  "name": "Personalized Love Sanctuary",
+  "description": "A beautiful, romantic digital gift that adapts to your partner's name, featuring a custom lock screen, starry skies, a floating 3D heart, and an interactive swinging love tree.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
